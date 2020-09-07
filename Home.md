@@ -6,11 +6,11 @@ If you detect an issue with the features of *labman_ud*, please feel free to ope
 
 Actually, the wiki covers the following topics:
 
-- [Installation and first steps](https://github.com/OscarPDR/labman_ud/wiki/Installation-and-first-steps)
-- [Deploying to production](https://github.com/OscarPDR/labman_ud/wiki/Deploying-to-production)
+- [Installation and first steps](https://github.com/morelab/labman_ud/wiki/Installation-and-first-steps)
+- [Deploying to production](https://github.com/morelab/labman_ud/wiki/Deploying-to-production)
 - [Useful commands](https://github.com/morelab/labman_ud/wiki/Useful-commands)
-- [Person CRUD](https://github.com/OscarPDR/labman_ud/wiki/Person-CRUD)
-- [Project CRUD](https://github.com/OscarPDR/labman_ud/wiki/Project-CRUD)
-- [Managing publications' data with Zotero](https://github.com/OscarPDR/labman_ud/wiki/Managing-publications'-data-with-Zotero)
-- [Pitfalls to avoid while using labman_ud](https://github.com/OscarPDR/labman_ud/wiki/Pitfalls-to-avoid-while-using-labman_ud)
-- [Migration to a new data model](https://github.com/OscarPDR/labman_ud/wiki/Migration-to-a-new-data-model)                                                   
+- [Person CRUD](https://github.com/morelab/labman_ud/wiki/Person-CRUD)
+- [Project CRUD](https://github.com/morelab/labman_ud/wiki/Project-CRUD)
+- [Managing publications' data with Zotero](https://github.com/morelab/labman_ud/wiki/Managing-publications'-data-with-Zotero)
+- [Pitfalls to avoid while using labman_ud](https://github.com/morelab/labman_ud/wiki/Pitfalls-to-avoid-while-using-labman_ud)
+- [Migration to a new data model](https://github.com/morelab/labman_ud/wiki/Migration-to-a-new-data-model)                                                   
